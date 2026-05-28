@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- META -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Sallah 🌙</title>
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@300;family=Raleway:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+  <link rel="stylesheet" href="styles/sallah.css" />
+</head>
+
+<body>
+  <!-- CANVAS -->
+  <canvas id="starfield"></canvas>
+  <canvas id="fireworks"></canvas>
+  <!-- HERO -->
+  <section class="hero">
+    <!-- BACKGROUND GLOW -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <!-- ISLAMIC PATTERN -->
+    <div class="pattern"></div>
+    <!-- MOON -->
+    <div class="moon-wrap">
+      <div class="moon-glow"></div>
+      <svg
+        class="moon-svg"
+        viewBox="0 0 200 200"
+        xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+          <radialGradient id="moonGrad" cx="40%" cy="40%" r="60%">
+            <stop offset="0%" stop-color="#F0C96A"/>
+            <stop offset="100%" stop-color="#9B7320"/>
+          </radialGradient>
+        </defs>
+
+        <circle cx="95" cy="100" r="72" fill="url(#moonGrad)"/>
+        <circle cx="118" cy="88" r="62" fill="#071712"/>
+        <polygon points="162,48 166,60 178,60 169,68 172,80 162,73 152,80 155,68 146,60 158,60" fill="#FFE680"/>
+      </svg>
+    </div>
+
+    <!-- TEXT -->
+    <p class="eid-label reveal">EID AL-ADHA</p>
+
+    <h1 class="hero-title reveal">Happy Sallah</h1>
+
+    <p class="hero-subtitle reveal">Eid Mubarak 🌙</p>
+    <p class="arabic-text reveal"> عيد مبارك</p>
+    <p class="hero-tagline reveal">May Allah fill your life with joy,peace, mercy, and endless blessings.</p>
+
+    <!-- COUNTDOWN -->
+    <div class="countdown reveal">
+      <div class="time-box">
+        <span id="minutes">01</span>
+        <small>Minutes</small>
+      </div>
+      <div class="time-box">
+        <span id="seconds">00</span>
+        <small>Seconds</small>
+      </div>
+
+    </div>
+    <!-- BUTTON -->
+    <button id="celebrateBtn" class="btn-sallah reveal">✨ Celebrate Now</button>
+
+  </section>
+  <!-- IMAGE SECTION -->
+  <section class="profile-section reveal">
+
+    <div class="profile-image">
+      <img src="images/sallah-image.jpg" alt="Abuhanif">
+    </div>
+    <div class="profile-content">
+      <h2>Eid Greetings From Abuhanif</h2>
+      <p>Wishing you and your family a beautiful Eid celebration filled with happiness, peace, love, and countless blessings.</p>
+    </div>
+  </section>
+  <!-- RAM SECTION -->
+  <section class="ram-section reveal">
+    <div class="ram-image">🐏</div>
+    <div class="ram-content">
+      <h2>The Spirit Of Sacrifice</h2>
+      <p>Eid Al-Adha reminds us of faith, devotion, gratitude, and kindness. May your heart shine with peace and  your home overflow with blessings.</p>
+    </div>
+  </section>
+  <!-- LANTERNS -->
+  <section class="lanterns-row reveal">
+    <div class="lantern lantern-red"></div>
+    <div class="lantern lantern-green"></div>
+    <div class="lantern lantern-purple"></div>
+  </section>
+
+  <!-- BLESSINGS -->
+  <section class="cards-section">
+    <h2 class="section-heading reveal">Sallah Blessings</h2>
+    <div class="cards-grid">
+      <article class="card reveal">
+        <div class="card-icon">🙏</div>
+        <h3>Faith</h3>
+        <p>May Allah strengthen your faith and answer all your prayers.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon">👨‍👩‍👧‍👦</div>
+        <h3>Family</h3>
+        <p>May your home be filled with love, joy, and togetherness.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon">☪️</div>
+        <h3>Peace</h3>
+        <p>May peace remain in your heart, your home, and your life.
+        </p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon">🌟</div>
+        <h3>Prosperity</h3>
+        <p>May this blessed Eid bring success, mercy, and happiness to you.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- DUA -->
+  <section class="dua-section reveal">
+    <h2>Special Eid Prayer</h2>
+    <p class="dua-arabic"> تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ</p>
+    <p class="dua-english">May Allah accept it from us and from you.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <h2>Eid Mubarak 🌙</h2>
+    <p>Made with ❤️ by Abuhanif </p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script/sallah.js"></script>
+
+</body>
+</html>
